@@ -3,7 +3,7 @@
 A progressive GenAI learning project built from scratch — starting from core fundamentals and culminating in a fully deployed, agentic AI system. Each project is independently functional and builds directly toward the capstone.
 
 ## 🔗 Live Demo
-**Try it here:** https://genai-knowledge-assistant.streamlit.app
+**Try it here:** https://ai-recrutement-intelligence-platform-hcxq9tskyqnksvrqmwhyqt.streamlit.app
 **API Docs:** https://knowledge-assistant-api.onrender.com/docs
 
 ## Project Journey
